@@ -4,7 +4,7 @@ All notable changes to DocConvert are recorded here. The format
 follows Keep a Changelog, and the project adheres to Semantic
 Versioning for the C ABI (`dc_*` symbols, error codes).
 
-## [Unreleased]
+## [0.13.1] - 2026-11-28
 
 - Local AI clients can start DocConvert with redirected input and output
   without getting the double-click welcome message.
