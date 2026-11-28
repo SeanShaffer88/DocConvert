@@ -35,7 +35,7 @@ pub mod toc;
 pub const VERSION: &str = env!("CARGO_PKG_VERSION");
 pub const VERSION_MAJOR: u32 = 0;
 pub const VERSION_MINOR: u32 = 13;
-pub const VERSION_PATCH: u32 = 0;
+pub const VERSION_PATCH: u32 = 1;
 
 // Error codes (mirror include/docconvert.h).
 pub const DC_OK: i32 = 0;
