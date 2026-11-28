@@ -23,8 +23,8 @@ Register it with your client, for example:
     }
   }
 
-Tools: convert, convert_file, front_matter, formats, matrix,
-capabilities.
+Tools: convert, convert_file, front_matter, toc, normalize, formats,
+matrix, capabilities.
 
   docconvert-mcp --help      this text (stderr-free, stdout)
   docconvert-mcp --version   version string

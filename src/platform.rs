@@ -109,7 +109,11 @@ pub fn write_file(path: &str, bytes: &[u8]) -> CResult<()> {
 /// exists only because the exe was double-clicked. Both halves matter —
 /// a script runs with no arguments too, and must never be made to wait.
 pub fn double_clicked(args: &[String]) -> bool {
-    args.is_empty() && console_is_fresh()
+    use std::io::IsTerminal;
+    args.is_empty()
+        && std::io::stdin().is_terminal()
+        && std::io::stdout().is_terminal()
+        && console_is_fresh()
 }
 
 /// What the CLI says when it is double-clicked: there is no window, so
